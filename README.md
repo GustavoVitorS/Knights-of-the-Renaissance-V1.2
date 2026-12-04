@@ -495,4 +495,4 @@ The goal of *Knights of the Renaissance* remains to evolve a lightweight browser
 
 ---
 
-*The journey has only just begun...............*
+*The journey has only just begun..................*
